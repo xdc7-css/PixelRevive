@@ -1,0 +1,86 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Testing and Jupyter checkpoints
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.ipynb_checkpoints/
+
+# Temporary files and logs
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.log
+logs/
+
+# Secrets and local environment configuration
+.env
+.env.*
+*.pem
+*.key
+
+# Datasets (preserve directory marker)
+datasets/*
+!datasets/.gitkeep
+
+# Model checkpoints and weights
+checkpoints/
+weights/
+saved_models/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.bin
+*.h5
+*.pb
+
+# Generated outputs (preserve directory marker)
+outputs/*
+!outputs/.gitkeep
